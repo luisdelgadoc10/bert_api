@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+ENV/
+
+# IDE / Editor configs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Databases (por si usas alguna local)
+*.sqlite3
+*.db
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Caches
+.cache/
+.pytest_cache/
+
+# Packaging
+dist/
+build/
+*.egg-info/
+
+# PyInstaller
+*.spec
+
+# Test reports
+htmlcov/
+coverage.xml
+nosetests.xml
+
+# Documentation builds
+docs/_build/
+
+# Flask
+instance/
+.webassets-cache
+
+# Scrapy
+.scrapy
+
+# Sphinx
+docs/_build/
+
+# Models pesados (si usas BERT u otros)
+modelos/
+*.bin
+*.pt
+*.pth
+*.safetensors
